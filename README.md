@@ -66,6 +66,7 @@ Não tem checklist rígido, mas no geral é isso aqui:
     - AlanDouglasASouza
     - olavogiraldijunior
 - **O projeto TEM que rodar na nossa máquina** — isso é fundamental. O fluxo é simples: primeiro tentamos rodar; se rodar, aí sim o projeto é analisado. Então garanta que dá pra **rodar seguindo o README**, em **Windows e Linux**. A forma fica a seu critério (Docker, online, o que preferir), mas **tem que funcionar localmente**.
+- Quando terminar o desafio, lembrando que precisa ser dentro do prazo, me manda um e-mail informando a entrega **olavo.junior@stone.com.br**.
 
 ## Prazo
 
